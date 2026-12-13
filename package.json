@@ -47,21 +47,21 @@
     "vue": "^3.4.0"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.1",
+    "@tsconfig/node22": "^22.0.8",
     "@types/node": "^22.20.5",
-    "@vitejs/plugin-vue": "^6.0.6",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/eslint-config-typescript": "^14.4.0",
     "@vue/tsconfig": "^0.9.1",
-    "eslint": "^10.13.0",
-    "eslint-plugin-vue": "^10.12.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.13.0",
     "jiti": "^2.6.1",
-    "prettier": "^3.5.0",
+    "prettier": "^3.10.2",
     "typescript": "~6.0.3",
-    "vite": "8.3.5",
+    "vite": "8.4.0",
     "vite-plugin-css-injected-by-js": "^5.0.3",
     "vite-plugin-dts": "^5.1.2",
-    "vue": "^3.5.0",
+    "vue": "^3.5.47",
     "vue-tsc": "^3.3.14"
   },
   "repository": {
@@ -71,6 +71,6 @@
   "homepage": "https://petritr.github.io/vue-calendar/",
   "license": "MIT",
   "dependencies": {
-    "temporal-polyfill": "^1.0.6"
+    "temporal-polyfill": "^1.0.9"
   }
 }
